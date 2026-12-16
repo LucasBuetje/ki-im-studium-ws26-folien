@@ -1,7 +1,7 @@
 # KI im Studium — Vorlesungsfolien (WS 2026/27)
 
 Vorlesungsfolien zum Kurs »KI im Studium« (Universität Konstanz, Wintersemester 2026/27).
-Dieses Repo ist öffentlich, damit die Folien niedrigschwellig erreichbar sind (kein ILIAS-Zugang nötig).
+Dieses Repo ist öffentlich, damit die Folien niedrigschwellig erreichbar sind (kein ILIAS-Zugang nötig). Es ist ein **Provisorium**: Sobald der ILIAS-Kurs für »KI im Studium« eingerichtet ist, ziehen die Folien dorthin um.
 
 ## Aufbau
 
